@@ -1,0 +1,62 @@
+{
+  "source": "generated 440 Hz laboratory test tone",
+  "audio_sample_rate_hz": 8000,
+  "adc_bits": 8,
+  "bit_rate_bps": 64000,
+  "channel_sample_rate_hz": 1024000,
+  "f0_hz": 64000,
+  "f1_hz": 128000,
+  "samples_per_bit": 16,
+  "audio_samples": 4000,
+  "duration_s": 0.5,
+  "bits": 32000,
+  "seed": 12,
+  "noiseless_bit_errors": 0,
+  "quantization_rmse": 0.0021864101388610747,
+  "selected_snr_db_per_channel_sample": 8,
+  "selected_reconstruction_rmse": 0.0021864101388610747,
+  "ber_sweep": [
+    {
+      "snr_db_per_channel_sample": -12,
+      "bit_errors": 12561,
+      "bits": 32000,
+      "ber": 0.39253125
+    },
+    {
+      "snr_db_per_channel_sample": -8,
+      "bit_errors": 8518,
+      "bits": 32000,
+      "ber": 0.2661875
+    },
+    {
+      "snr_db_per_channel_sample": -4,
+      "bit_errors": 3289,
+      "bits": 32000,
+      "ber": 0.10278125
+    },
+    {
+      "snr_db_per_channel_sample": 0,
+      "bit_errors": 285,
+      "bits": 32000,
+      "ber": 0.00890625
+    },
+    {
+      "snr_db_per_channel_sample": 4,
+      "bit_errors": 0,
+      "bits": 32000,
+      "ber": 0.0
+    },
+    {
+      "snr_db_per_channel_sample": 8,
+      "bit_errors": 0,
+      "bits": 32000,
+      "ber": 0.0
+    },
+    {
+      "snr_db_per_channel_sample": 12,
+      "bit_errors": 0,
+      "bits": 32000,
+      "ber": 0.0
+    }
+  ]
+}
